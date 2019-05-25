@@ -1,13 +1,14 @@
 # App - Interstellar War Game App
 
 ## Team structure and roles 
-+ Xiaoquan Hu  u6590691 - team leader, game App design and implementation, including the game structure and GUI implementation  
-+ Wenjuan Liao u6469860 - game App design and implementation, including the game structure and GUI implementation 
-+ Chunze Fu u5885811 - Unit testing, GUI rendering, note taker, wiki documentation 
-+ Yuyuan Liang u6319242 - tricky android code, app state, client-server functionality 
++ Xiaoquan Hu - team leader, game App design and implementation, including the game structure and GUI implementation  
++ Wenjuan Liao - game App design and implementation, including the game structure and GUI implementation 
++ Chunze Fu - Unit testing, GUI rendering, note taker, wiki documentation 
++ Yuyuan Liang - tricky android code, app state, client-server functionality 
 
 ## App Overview 
 
+![](https://github.com/ProgrammableEric/Interstellar_War/blob/master/WX20190523-225825.png) ![](https://github.com/ProgrammableEric/Interstellar_War/blob/master/WX20190523-225934.png) ![](https://github.com/ProgrammableEric/Interstellar_War/blob/master/WX20190523-225911.png)
 
 Interstellar War is an exciting adventure game for you at all time!
 
@@ -32,16 +33,6 @@ Interstellar War is an exciting adventure game for you at all time!
 + [Meeting 2 - 06/05/2019 - divide up tasks](meeting2)
 + [Meeting 3 - 15/05/2019 - consider and plan extension aspects](meeting3)
 + [Meeting 4 - 22/05/2019 - review and practice demo](meeting4)
-
-## Statement of Originality
-
-I, Chunze Fu declare that everything I have submitted in this assignment is entirely my own work, with exceptions given below.
-
-I, Xiaoquan Hu declare that everything I have submitted in this assignment is entirely my own work, with exceptions given below.
-
-I, Yuyuan Liang declare that everything I have submitted in this assignment is entirely my own work, with exceptions given below.
-
-I, Wenjuan Liao declare that everything I have submitted in this assignment is entirely my own work, with exceptions given below.
 
 **Reference**
 
